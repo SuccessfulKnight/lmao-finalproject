@@ -19,4 +19,4 @@ class MyClient(discord.Client):
 intents = discord.Intents.default()
 intents.message_content = True
 client = MyClient(intents=intents)
-client.run('MTQ0NTE3NDUwMjU5NzA2NjgyNg.GUsHeO.7D5te_3y5Dl7uUayXfjmXGGxIUmC7kpFszE6pU')
+client.run('youclienttoken')
